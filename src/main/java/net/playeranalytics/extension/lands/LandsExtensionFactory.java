@@ -35,7 +35,7 @@ public class LandsExtensionFactory {
 
     private boolean isAvailable() {
         try {
-            Class.forName("me.angeschossen.lands.api.integration.LandsIntegration");
+            Class.forName("me.angeschossen.lands.api.LandsIntegration");
             return true;
         } catch (ClassNotFoundException e) {
             return false;
